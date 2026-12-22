@@ -10,7 +10,7 @@
 <img src="https://skillicons.dev/icons?i=cs,css,html,js,ts,py,go&perline=13" alt="Linguagens" />
  
 ### Platforms & Frameworks
-<img src="https://skillicons.dev/icons?i=astro,dotnet,nodejs,tailwind,bootstrap,angular&perline=13" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,tailwind,bootstrap,astro,angular&perline=13" alt="Frameworks" />
  
 ### Tools, Clould, Data Base & Systems
 <img src="https://skillicons.dev/icons?i=aws,azure,cloudflare,docker,git,linux,mysql,mongodb,nginx,postgres,powershell,sqlite,vscode,windows&perline=13" alt="Ferramentas" />
