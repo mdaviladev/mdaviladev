@@ -12,8 +12,8 @@
 ### Platforms & Frameworks
 <img src="https://skillicons.dev/icons?i=astro,blazor,dotnet,nodejs,tailwind,yarn&perline=13" alt="Frameworks" />
  
-### Tools & Systems
-<img src="https://skillicons.dev/icons?i=bash,docker,git,linux,md,mongodb,nginx,postgres,mysql,mssql,powershell,vscode,windows&perline=13" alt="Ferramentas" />
+### Tools, cloud, Data Base & Systems
+<img src="https://skillicons.dev/icons?i=bash,docker,git,aws,azure,cloudflare,sqlite, mongodb,nginx,postgres,mysql,sqlserver,powershell,vscode,linux,windows&perline=13" alt="Ferramentas" />
  
 </div>
  
