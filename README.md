@@ -15,7 +15,6 @@
 ### Tools, cloud, Data Base & Systems
 <img src="https://skillicons.dev/icons?i=aws,azure,bash,cloudflare,docker,git,linux,mysql,mongodb,nginx,postgres,powershell,sqlite,vscode,windows&perline=13" alt="Ferramentas" />
 
-### Microsoft 
 <p align="center">
   <a href="https://go-skill-icons.vercel.app/">
     <img
