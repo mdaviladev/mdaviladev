@@ -13,7 +13,7 @@
 <img src="https://skillicons.dev/icons?i=astro,dotnet,nodejs,tailwind&perline=13" alt="Frameworks" />
  
 ### Tools, cloud, Data Base & Systems
-<img src="https://skillicons.dev/icons?i=aws,azure,bash,cloudflare,docker,git,linux,mysql,mongodb,nginx,postgres,powershell,sqlite,vscode,windows&perline=13" alt="Ferramentas" />
+<img src="https://skillicons.dev/icons?i=aws,azure,cloudflare,docker,git,linux,mysql,mongodb,nginx,postgres,powershell,sqlite,vscode,windows&perline=13" alt="Ferramentas" />
 
 </div>
  
