@@ -7,10 +7,10 @@
 <img src="./github-metrics.svg" alt="Minhas métricas do GitHub" />
  
 ### Languages
-<img src="https://skillicons.dev/icons?i=cs,blazor,css,html,js,py,ts&perline=13" alt="Linguagens" />
+<img src="https://skillicons.dev/icons?i=cs,css,html,js,py,ts&perline=13" alt="Linguagens" />
  
 ### Platforms & Frameworks
-<img src="https://skillicons.dev/icons?i=astro,blazor,dotnet,nodejs,tailwind,yarn&perline=13" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=astro,dotnet,nodejs,tailwind,yarn&perline=13" alt="Frameworks" />
  
 ### Tools, cloud, Data Base & Systems
 <img src="https://skillicons.dev/icons?i=aws,azure,bash,cloudflare,docker,git,linux,mysql, mongodb,nginx,postgres,powershell,sqlite,vscode,windows&perline=13" alt="Ferramentas" />
