@@ -16,7 +16,13 @@
 <img src="https://skillicons.dev/icons?i=aws,azure,bash,cloudflare,docker,git,linux,mysql,mongodb,nginx,postgres,powershell,sqlite,vscode,windows&perline=13" alt="Ferramentas" />
 
 ### Microsoft 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=blazor,sqlserver,wasm)
+<p align="center">
+  <a href="https://go-skill-icons.vercel.app/">
+    <img
+      src="https://go-skill-icons.vercel.app/api/icons?i=git,kubernetes,docker,c,vim"
+    />
+  </a>
+</p>
 
 </div>
  
